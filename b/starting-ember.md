@@ -64,8 +64,8 @@ The company is also working on getting the first product to market.
 
 ## Why I'm Doing This
 
-Before providing anything, I'll post a declaration of what, in my opinion, we all deserve but were denied. If others do it right, I'll happily suspend my efforts on Ember and support their initiatives instead.
+Before providing anything, I'm posting a declaration of what, in my opinion, we all deserve but have been denied.
 
 It is also, too big of a challenge for any mere mortal individual to tackle alone. I hope I can meet like-minded individuals who share the same vision and are willing to contribute their skills and efforts to create what they deserve. Each new connection in this journey counts as a life success to me.
 
-!["Which one is more important, the journey or the destination?" "The Company"](/media/journey-or-destination-company.jpg)
+!["Which one is more important, the journey or the destination?" "The Company" Credit: James Norbury, https://www.boredpanda.com/dragons-pandas-spread-happiness-comics-jamesnorbury](/media/journey-or-destination-company.jpg)
