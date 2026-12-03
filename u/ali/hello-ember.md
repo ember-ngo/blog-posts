@@ -19,6 +19,6 @@ Here, I'll share thoughts, stories and experiences that are more personal than w
 
 
 ![Swiping the floor before Tango class](/media/tango-swiping-floor.jpg)
-This is me, swiping the floor before a Tango class with a great Maestro, taken by no none other than the Maestro himself.
+This is me, swiping the floor before a Tango class with a great Maestro, taken by no none other than Albano Goldenberg himself.
 
 See the [official welcome](../../b/starting-ember.md) for more about the site.
